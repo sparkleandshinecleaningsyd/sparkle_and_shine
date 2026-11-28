@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { FloatingCallButton } from "@/components/layout/FloatingCallButton";
 import { config } from "@/lib/data";
 import { getLocalBusinessSchema } from "@/lib/schema";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({
   subsets: ["latin"],
@@ -108,6 +109,7 @@ export default function RootLayout({
           <Footer />
         </div>
         <FloatingCallButton />
+        <Analytics />
       </body>
     </html>
   );
